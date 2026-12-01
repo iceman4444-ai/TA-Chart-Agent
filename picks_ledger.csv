@@ -915,3 +915,11 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-11-30,control,DG,4.4,137.97,135.82,afternoon,6.0,56,1.6,Mixed,bullish
 2026-11-30,control,WAB,4.4,293.12,290.02,afternoon,2.1,53,1.1,Mixed,bullish
 2026-11-30,control,SHW,4.5,359.56,351.12,afternoon,6.9,59,2.3,Mixed,bullish
+2026-12-01,pick,TTWO,4.9,237.61,234.59,morning,13.8,64,1.3,Mixed,bullish
+2026-12-01,pick,CHTR,4.8,150.23,137.22,morning,26.4,67,8.7,Mixed,bullish
+2026-12-01,pick,CLX,4.7,111.65,104.94,morning,21.2,72,6.0,Mixed,bullish
+2026-12-01,pick,LOW,4.6,236.67,236.57,morning,15.2,69,0.0,Mixed,bullish
+2026-12-01,pick,MMM,4.5,190.04,184.74,morning,9.2,63,2.8,Mixed,bullish
+2026-12-01,control,DIS,4.4,128.59,119.93,morning,14.3,73,6.7,Mixed,bullish
+2026-12-01,control,BX,4.3,121.71,120.01,morning,5.1,56,1.4,Mixed,bullish
+2026-12-01,control,APO,4.4,123.58,121.53,morning,5.5,58,1.7,Mixed,bullish
