@@ -945,3 +945,10 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-03,control,ARES,4.4,137.26,136.06,morning,9.8,61,0.9,Mixed,bullish
 2026-12-03,control,TSLA,4.4,424.59,420.01,morning,11.5,63,1.1,Mixed,bullish
 2026-12-03,control,D,4.4,69.94,68.88,morning,7.7,69,1.5,Mixed,bullish
+2026-12-03,pick,TLN,4.8,398.27,384.87,afternoon,13.6,62,3.4,Mixed,bullish
+2026-12-03,pick,MPWR,4.6,1458.09,1434.71,afternoon,11.7,58,1.6,Mixed,bullish
+2026-12-03,pick,TSLA,4.5,424.76,420.01,afternoon,11.3,63,1.1,Mixed,bullish
+2026-12-03,pick,CF,4.5,120.24,119.17,afternoon,2.2,53,0.9,Mixed,bullish
+2026-12-03,control,GNRC,4.4,234.77,232.61,afternoon,15.6,66,0.9,Mixed,bullish
+2026-12-03,control,FTNT,4.4,164.58,156.58,afternoon,5.1,67,4.9,Mixed,bullish
+2026-12-03,control,TKO,4.4,203.96,199.69,afternoon,10.7,66,2.1,Mixed,bullish
