@@ -937,3 +937,11 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-02,control,FERG,4.4,259.83,253.27,afternoon,10.0,60,2.5,Mixed,bullish
 2026-12-02,control,TSLA,4.4,424.59,420.01,afternoon,11.5,63,1.1,Mixed,bullish
 2026-12-02,control,CME,4.4,323.63,311.88,afternoon,9.7,69,3.6,Mixed,bullish
+2026-12-03,pick,APP,5.0,422.37,403.86,morning,32.2,66,4.4,Mixed,bullish
+2026-12-03,pick,TTWO,4.8,240.29,234.59,morning,14.4,65,2.4,Mixed,bullish
+2026-12-03,pick,EL,4.6,117.72,109.31,morning,13.1,66,7.1,Mixed,bullish
+2026-12-03,pick,MMM,4.5,191.92,186.18,morning,9.7,65,3.0,Mixed,bullish
+2026-12-03,pick,ABNB,4.5,184.32,179.94,morning,7.7,58,2.4,Mixed,bullish
+2026-12-03,control,ARES,4.4,137.26,136.06,morning,9.8,61,0.9,Mixed,bullish
+2026-12-03,control,TSLA,4.4,424.59,420.01,morning,11.5,63,1.1,Mixed,bullish
+2026-12-03,control,D,4.4,69.94,68.88,morning,7.7,69,1.5,Mixed,bullish
