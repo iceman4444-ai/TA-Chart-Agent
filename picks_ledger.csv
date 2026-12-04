@@ -952,3 +952,11 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-03,control,GNRC,4.4,234.77,232.61,afternoon,15.6,66,0.9,Mixed,bullish
 2026-12-03,control,FTNT,4.4,164.58,156.58,afternoon,5.1,67,4.9,Mixed,bullish
 2026-12-03,control,TKO,4.4,203.96,199.69,afternoon,10.7,66,2.1,Mixed,bullish
+2026-12-04,pick,CDW,4.7,183.99,169.83,afternoon,17.4,63,7.7,Risk-off,bullish
+2026-12-04,pick,CRL,4.7,363.49,341.11,afternoon,10.8,62,6.2,Risk-off,bullish
+2026-12-04,pick,BIIB,4.6,301.54,277.28,afternoon,22.6,72,8.0,Risk-off,bullish
+2026-12-04,pick,REGN,4.6,1018.84,958.31,afternoon,17.9,70,5.9,Risk-off,bullish
+2026-12-04,pick,TDY,4.6,673.80,669.67,afternoon,6.6,60,0.6,Risk-off,bullish
+2026-12-04,control,MPWR,4.5,1339.74,1334.98,afternoon,2.6,52,0.4,Risk-off,bullish
+2026-12-04,control,IBM,4.5,270.61,262.12,afternoon,13.3,69,3.1,Risk-off,bullish
+2026-12-04,control,SHW,4.4,362.50,352.72,afternoon,6.9,60,2.7,Risk-off,bullish
