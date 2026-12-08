@@ -976,3 +976,7 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-08,control,CVNA,4.3,74.48,72.66,morning,12.2,59,2.4,Risk-off,bullish
 2026-12-08,control,DLTR,4.4,150.17,144.14,morning,13.8,59,4.0,Risk-off,bullish
 2026-12-08,control,VZ,4.4,48.72,48.19,morning,7.0,66,1.1,Risk-off,bullish
+2026-12-08,pick,NET,4.7,376.00,335.91,afternoon,18.6,64,10.7,Risk-off,bullish
+2026-12-08,control,GEN,4.3,32.81,30.52,afternoon,20.6,67,7.0,Risk-off,bullish
+2026-12-08,control,IBM,4.4,286.19,277.63,afternoon,18.7,74,3.0,Risk-off,bullish
+2026-12-08,control,CBOE,4.3,388.74,365.72,afternoon,16.7,72,5.9,Risk-off,bullish
