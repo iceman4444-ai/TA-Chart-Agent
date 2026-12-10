@@ -988,3 +988,9 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-09,control,TTWO,4.4,237.24,234.59,morning,11.7,61,1.1,Risk-off,bullish
 2026-12-09,control,MSCI,4.3,665.20,645.99,morning,8.7,62,2.9,Risk-off,bullish
 2026-12-09,control,GEN,4.3,32.81,30.52,morning,20.6,67,7.0,Risk-off,bullish
+2026-12-09,pick,PANW,4.8,455.87,401.53,afternoon,21.4,67,11.9,Risk-off,bullish
+2026-12-09,pick,GNRC,4.6,221.83,220.26,afternoon,8.7,57,0.7,Risk-off,bullish
+2026-12-09,pick,PDD,4.6,89.12,88.28,afternoon,9.2,62,0.9,Risk-off,bullish
+2026-12-09,control,REGN,4.4,1052.01,978.82,afternoon,19.4,72,7.0,Risk-off,bullish
+2026-12-09,control,TRGP,4.3,312.59,295.60,afternoon,7.3,62,5.4,Risk-off,bullish
+2026-12-09,control,GD,4.3,379.42,375.86,afternoon,7.4,66,0.9,Risk-off,bullish
