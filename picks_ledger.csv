@@ -1002,3 +1002,11 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-10,control,ABNB,4.3,189.58,180.37,morning,8.8,62,4.9,Risk-off,bullish
 2026-12-10,control,CSGP,4.3,33.68,33.43,morning,8.2,57,0.7,Risk-off,bullish
 2026-12-10,control,CMCSA,4.5,27.17,27.08,morning,15.4,68,0.3,Risk-off,bullish
+2026-12-11,pick,PANW,4.8,439.12,401.53,morning,16.7,62,8.6,Risk-off,bullish
+2026-12-11,pick,APP,4.5,438.37,423.60,morning,31.9,65,3.4,Risk-off,bullish
+2026-12-11,pick,BIIB,4.5,301.41,277.28,morning,19.7,69,8.0,Risk-off,bullish
+2026-12-11,pick,CHTR,4.5,174.56,159.56,morning,38.2,70,8.6,Risk-off,bullish
+2026-12-11,pick,AKAM,4.4,107.94,98.16,morning,14.0,62,9.1,Risk-off,bullish
+2026-12-11,control,NDAQ,4.1,112.17,108.98,morning,8.5,60,2.8,Risk-off,bullish
+2026-12-11,control,SN,4.2,246.83,237.05,morning,15.0,60,4.0,Risk-off,bullish
+2026-12-11,control,CASY,4.1,741.32,708.90,morning,8.3,66,4.4,Risk-off,bullish
