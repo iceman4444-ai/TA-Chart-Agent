@@ -1010,3 +1010,11 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-11,control,NDAQ,4.1,112.17,108.98,morning,8.5,60,2.8,Risk-off,bullish
 2026-12-11,control,SN,4.2,246.83,237.05,morning,15.0,60,4.0,Risk-off,bullish
 2026-12-11,control,CASY,4.1,741.32,708.90,morning,8.3,66,4.4,Risk-off,bullish
+2026-12-15,pick,PANW,4.8,430.13,403.37,morning,13.9,58,6.2,Risk-off,bullish
+2026-12-15,pick,CHTR,4.7,174.55,159.56,morning,35.4,70,8.6,Risk-off,bullish
+2026-12-15,pick,RKT,4.6,15.71,14.66,morning,18.0,62,6.7,Risk-off,bullish
+2026-12-15,pick,BIIB,4.5,300.32,277.28,morning,17.8,68,7.7,Risk-off,bullish
+2026-12-15,pick,CVNA,4.5,78.21,76.96,morning,15.4,62,1.6,Risk-off,bullish
+2026-12-15,control,FOX,4.1,62.34,60.34,morning,5.7,58,3.2,Risk-off,bullish
+2026-12-15,control,LDOS,4.2,140.07,137.08,morning,6.5,59,2.1,Risk-off,bullish
+2026-12-15,control,NOC,4.1,574.49,565.18,morning,6.8,61,1.6,Risk-off,bullish
