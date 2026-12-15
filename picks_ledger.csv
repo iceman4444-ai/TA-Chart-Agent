@@ -1018,3 +1018,8 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-15,control,FOX,4.1,62.34,60.34,morning,5.7,58,3.2,Risk-off,bullish
 2026-12-15,control,LDOS,4.2,140.07,137.08,morning,6.5,59,2.1,Risk-off,bullish
 2026-12-15,control,NOC,4.1,574.49,565.18,morning,6.8,61,1.6,Risk-off,bullish
+2026-12-15,pick,AKAM,4.5,108.93,98.82,afternoon,15.0,63,9.3,Risk-off,bullish
+2026-12-15,pick,TKO,4.4,220.90,210.63,afternoon,16.5,73,4.6,Risk-off,bullish
+2026-12-15,control,BR,3.9,190.25,186.15,afternoon,4.7,55,2.2,Risk-off,bullish
+2026-12-15,control,TDG,4.1,1249.15,1216.51,afternoon,6.4,58,2.6,Risk-off,bullish
+2026-12-15,control,MLM,3.9,546.62,536.54,afternoon,5.1,54,1.8,Risk-off,bullish
