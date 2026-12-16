@@ -1031,3 +1031,7 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-16,control,LYV,4.2,193.26,186.93,morning,7.6,65,3.3,Risk-off,bullish
 2026-12-16,control,FFIV,4.2,410.68,404.56,morning,7.8,65,1.5,Risk-off,bullish
 2026-12-16,control,FTNT,4.2,171.60,168.55,morning,10.1,60,1.8,Risk-off,bullish
+2026-12-16,pick,CSCO,4.7,120.15,116.77,afternoon,13.5,68,2.8,Risk-off,bullish
+2026-12-16,control,NRG,4.3,103.80,101.80,afternoon,6.7,58,1.9,Risk-off,bullish
+2026-12-16,control,NET,4.3,348.51,335.91,afternoon,10.7,56,3.6,Risk-off,bullish
+2026-12-16,control,COHR,4.3,258.98,234.90,afternoon,10.3,57,9.3,Risk-off,bullish
