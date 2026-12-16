@@ -1023,3 +1023,11 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-15,control,BR,3.9,190.25,186.15,afternoon,4.7,55,2.2,Risk-off,bullish
 2026-12-15,control,TDG,4.1,1249.15,1216.51,afternoon,6.4,58,2.6,Risk-off,bullish
 2026-12-15,control,MLM,3.9,546.62,536.54,afternoon,5.1,54,1.8,Risk-off,bullish
+2026-12-16,pick,PANW,4.8,439.64,403.37,morning,16.2,61,8.3,Risk-off,bullish
+2026-12-16,pick,CHTR,4.6,173.47,159.56,morning,33.2,69,8.0,Risk-off,bullish
+2026-12-16,pick,AKAM,4.5,108.93,98.82,morning,15.0,63,9.3,Risk-off,bullish
+2026-12-16,pick,BIIB,4.4,294.40,277.28,morning,14.9,63,5.8,Risk-off,bullish
+2026-12-16,pick,TKO,4.4,220.90,210.49,morning,16.9,73,4.7,Risk-off,bullish
+2026-12-16,control,LYV,4.2,193.26,186.93,morning,7.6,65,3.3,Risk-off,bullish
+2026-12-16,control,FFIV,4.2,410.68,404.56,morning,7.8,65,1.5,Risk-off,bullish
+2026-12-16,control,FTNT,4.2,171.60,168.55,morning,10.1,60,1.8,Risk-off,bullish
