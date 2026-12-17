@@ -1043,3 +1043,10 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-17,control,FFIV,4.0,436.95,436.27,morning,14.9,70,0.2,Risk-off,bullish
 2026-12-17,control,IBM,4.4,267.77,262.12,morning,8.2,57,2.1,Risk-off,bullish
 2026-12-17,control,COHR,4.3,258.98,234.90,morning,10.3,57,9.3,Risk-off,bullish
+2026-12-17,pick,NET,4.8,366.05,335.91,afternoon,16.2,59,8.2,Risk-off,bullish
+2026-12-17,pick,COHR,4.8,287.37,267.10,afternoon,22.9,64,7.1,Risk-off,bullish
+2026-12-17,pick,FTNT,4.8,179.48,168.55,afternoon,15.5,64,6.1,Risk-off,bullish
+2026-12-17,pick,MPWR,4.7,1539.97,1464.37,afternoon,18.8,61,4.9,Risk-off,bullish
+2026-12-17,control,META,4.1,703.80,681.60,afternoon,8.4,63,3.2,Risk-off,bullish
+2026-12-17,control,CHTR,4.6,173.14,159.56,afternoon,30.3,68,7.8,Risk-off,bullish
+2026-12-17,control,CSCO,4.5,125.22,116.77,afternoon,18.1,72,6.7,Risk-off,bullish
