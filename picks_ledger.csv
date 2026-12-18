@@ -1058,3 +1058,6 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-18,control,PLTR,4.4,194.80,187.79,morning,8.0,63,3.6,Risk-off,bullish
 2026-12-18,control,HONA,4.2,168.99,163.34,morning,4.3,56,3.3,Risk-off,bullish
 2026-12-18,control,WDC,4.2,380.03,375.51,morning,16.0,64,1.2,Risk-off,bullish
+2026-12-18,pick,APP,4.7,491.71,470.42,afternoon,39.3,72,4.3,Risk-off,bullish
+2026-12-18,control,HCA,4.4,490.26,481.01,afternoon,2.8,56,1.9,Risk-off,bullish
+2026-12-18,control,WAT,4.4,483.29,469.30,afternoon,4.9,59,2.9,Risk-off,bullish
