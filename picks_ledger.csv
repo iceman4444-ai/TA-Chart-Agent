@@ -1061,3 +1061,11 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-18,pick,APP,4.7,491.71,470.42,afternoon,39.3,72,4.3,Risk-off,bullish
 2026-12-18,control,HCA,4.4,490.26,481.01,afternoon,2.8,56,1.9,Risk-off,bullish
 2026-12-18,control,WAT,4.4,483.29,469.30,afternoon,4.9,59,2.9,Risk-off,bullish
+2026-12-21,pick,META,5.0,722.49,718.91,afternoon,11.3,67,0.5,Risk-off,bullish
+2026-12-21,pick,NET,5.0,398.00,342.79,afternoon,25.7,65,13.9,Risk-off,bullish
+2026-12-21,pick,ANET,5.0,230.67,207.22,afternoon,22.9,70,10.2,Risk-off,bullish
+2026-12-21,pick,AVGO,5.0,399.79,385.66,afternoon,19.1,69,3.5,Risk-off,bullish
+2026-12-21,pick,MPWR,5.0,1532.54,1474.89,afternoon,17.7,61,3.8,Risk-off,bullish
+2026-12-21,control,GM,4.7,91.43,87.94,afternoon,9.3,65,3.8,Risk-off,bullish
+2026-12-21,control,PANW,4.8,493.26,429.84,afternoon,28.6,71,12.9,Risk-off,bullish
+2026-12-21,control,PWR,4.7,662.64,645.27,afternoon,8.6,58,2.6,Risk-off,bullish
