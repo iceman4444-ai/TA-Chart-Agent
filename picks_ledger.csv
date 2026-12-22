@@ -1069,3 +1069,11 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-21,control,GM,4.7,91.43,87.94,afternoon,9.3,65,3.8,Risk-off,bullish
 2026-12-21,control,PANW,4.8,493.26,429.84,afternoon,28.6,71,12.9,Risk-off,bullish
 2026-12-21,control,PWR,4.7,662.64,645.27,afternoon,8.6,58,2.6,Risk-off,bullish
+2026-12-22,pick,META,5.0,722.49,718.91,morning,11.3,67,0.5,Risk-off,bullish
+2026-12-22,pick,NET,5.0,398.00,342.79,morning,25.7,65,13.9,Risk-off,bullish
+2026-12-22,pick,ANET,5.0,230.67,207.22,morning,22.9,70,10.2,Risk-off,bullish
+2026-12-22,pick,AVGO,5.0,399.79,384.95,morning,19.4,70,3.7,Risk-off,bullish
+2026-12-22,pick,MPWR,5.0,1532.54,1474.89,morning,17.7,61,3.8,Risk-off,bullish
+2026-12-22,control,CHTR,4.8,174.92,161.94,morning,28.9,64,7.4,Risk-off,bullish
+2026-12-22,control,NCLH,4.8,19.24,18.94,morning,10.6,59,1.6,Risk-off,bullish
+2026-12-22,control,COHR,4.5,284.54,267.10,morning,22.1,62,6.1,Risk-off,bullish
