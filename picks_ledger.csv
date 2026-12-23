@@ -1091,3 +1091,8 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-23,control,NXPI,4.7,272.35,262.82,morning,8.4,57,3.5,Risk-off,bullish
 2026-12-23,control,NRG,4.6,109.08,101.80,morning,12.1,64,6.7,Risk-off,bullish
 2026-12-23,control,TDG,4.6,1279.04,1250.79,morning,7.7,62,2.2,Risk-off,bullish
+2026-12-23,pick,PLTR,5.0,207.83,187.79,afternoon,15.1,69,9.6,Mixed,bullish
+2026-12-23,pick,CRWD,4.8,257.07,240.76,afternoon,7.6,58,6.3,Mixed,bullish
+2026-12-23,control,HWM,4.6,247.61,246.51,afternoon,13.2,66,0.4,Mixed,bullish
+2026-12-23,control,AXON,4.5,423.93,384.70,afternoon,12.8,61,9.3,Mixed,bullish
+2026-12-23,control,FFIV,4.5,448.04,436.27,afternoon,18.3,70,2.6,Mixed,bullish
