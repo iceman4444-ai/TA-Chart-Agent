@@ -1104,3 +1104,8 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-24,control,AMZN,4.5,273.24,272.11,morning,6.2,63,0.4,Mixed,bullish
 2026-12-24,control,CSCO,4.5,131.09,120.10,morning,22.2,75,8.4,Mixed,bullish
 2026-12-24,control,CVNA,4.6,81.49,77.92,morning,16.2,66,4.4,Mixed,bullish
+2026-12-24,pick,ANET,4.8,234.54,212.34,afternoon,23.9,69,9.5,Mixed,bullish
+2026-12-24,pick,AVGO,4.8,398.38,384.95,afternoon,18.0,66,3.4,Mixed,bullish
+2026-12-24,control,TDG,4.6,1298.29,1250.79,afternoon,8.4,65,3.7,Mixed,bullish
+2026-12-24,control,COHR,4.5,257.40,255.39,afternoon,11.1,52,0.8,Mixed,bullish
+2026-12-24,control,FOXA,4.6,74.13,69.69,afternoon,10.1,69,6.0,Mixed,bullish
