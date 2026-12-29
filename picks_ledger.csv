@@ -1133,3 +1133,9 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-29,control,TDG,4.5,1304.19,1299.60,morning,8.6,66,0.4,Mixed,bullish
 2026-12-29,control,HUM,4.5,439.91,424.98,morning,4.7,58,3.4,Mixed,bullish
 2026-12-29,control,PLTR,4.5,206.82,188.75,morning,14.5,67,8.7,Mixed,bullish
+2026-12-29,pick,SHOP,4.7,177.28,163.14,afternoon,14.3,66,8.0,Mixed,bullish
+2026-12-29,pick,PLTR,4.6,208.53,190.76,afternoon,15.1,68,8.5,Mixed,bullish
+2026-12-29,pick,AVGO,4.6,397.98,384.95,afternoon,17.0,65,3.3,Mixed,bullish
+2026-12-29,control,DG,4.4,143.97,138.36,afternoon,5.9,62,3.9,Mixed,bullish
+2026-12-29,control,COR,4.4,366.76,356.65,afternoon,5.4,64,2.8,Mixed,bullish
+2026-12-29,control,GEN,4.5,33.33,31.81,afternoon,12.0,65,4.6,Mixed,bullish
