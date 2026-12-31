@@ -1162,3 +1162,8 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-31,control,LMT,4.4,634.31,612.98,morning,5.3,64,3.4,Risk-off,bullish
 2026-12-31,control,ADP,4.3,321.51,313.74,morning,4.9,63,2.4,Risk-off,bullish
 2026-12-31,control,APP,4.4,495.14,470.42,morning,28.7,69,5.0,Risk-off,bullish
+2026-12-31,pick,CSCO,4.5,134.31,126.18,afternoon,22.3,71,6.1,Risk-off,bullish
+2026-12-31,pick,FFIV,4.5,466.28,437.82,afternoon,23.2,73,6.1,Risk-off,bullish
+2026-12-31,control,CBOE,4.4,384.87,374.69,afternoon,6.9,64,2.6,Risk-off,bullish
+2026-12-31,control,AMT,4.2,195.84,192.91,afternoon,4.2,57,1.5,Risk-off,bullish
+2026-12-31,control,CPRT,4.4,33.93,33.53,afternoon,7.7,63,1.2,Risk-off,bullish
