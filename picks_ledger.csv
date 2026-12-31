@@ -1154,3 +1154,11 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-30,control,ADP,4.3,321.51,313.74,afternoon,4.9,63,2.4,Risk-off,bullish
 2026-12-30,control,COR,4.4,365.75,357.72,afternoon,5.0,62,2.2,Risk-off,bullish
 2026-12-30,control,MRNA,4.5,259.88,244.22,afternoon,11.5,59,6.0,Risk-off,bullish
+2026-12-31,pick,OKTA,4.8,254.05,219.59,morning,23.3,70,13.6,Risk-off,bullish
+2026-12-31,pick,CRWD,4.7,272.10,250.22,morning,13.0,64,8.0,Risk-off,bullish
+2026-12-31,pick,AKAM,4.7,125.32,121.41,morning,26.9,74,3.1,Risk-off,bullish
+2026-12-31,pick,NET,4.6,417.01,370.06,morning,28.0,67,11.3,Risk-off,bullish
+2026-12-31,pick,P,4.6,139.17,135.47,morning,19.9,65,2.7,Risk-off,bullish
+2026-12-31,control,LMT,4.4,634.31,612.98,morning,5.3,64,3.4,Risk-off,bullish
+2026-12-31,control,ADP,4.3,321.51,313.74,morning,4.9,63,2.4,Risk-off,bullish
+2026-12-31,control,APP,4.4,495.14,470.42,morning,28.7,69,5.0,Risk-off,bullish
