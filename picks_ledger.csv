@@ -1167,3 +1167,11 @@ date,kind,ticker,score,close,support,slot,ext_50,rsi,stop_pct,regime,sentiment
 2026-12-31,control,CBOE,4.4,384.87,374.69,afternoon,6.9,64,2.6,Risk-off,bullish
 2026-12-31,control,AMT,4.2,195.84,192.91,afternoon,4.2,57,1.5,Risk-off,bullish
 2026-12-31,control,CPRT,4.4,33.93,33.53,afternoon,7.7,63,1.2,Risk-off,bullish
+2027-01-01,pick,AKAM,4.7,122.62,121.41,morning,23.4,68,1.0,Risk-off,bullish
+2027-01-01,pick,NET,4.6,410.41,371.40,morning,25.1,65,9.5,Risk-off,bullish
+2027-01-01,pick,CSCO,4.5,134.31,126.18,morning,22.3,71,6.1,Risk-off,bullish
+2027-01-01,pick,P,4.5,136.02,135.61,morning,17.0,62,0.3,Risk-off,bullish
+2027-01-01,pick,FFIV,4.5,466.28,437.82,morning,23.2,73,6.1,Risk-off,bullish
+2027-01-01,control,META,4.2,703.13,687.05,morning,8.4,56,2.3,Risk-off,bullish
+2027-01-01,control,PANW,4.4,514.17,474.83,morning,27.7,72,7.7,Risk-off,bullish
+2027-01-01,control,CPRT,4.4,33.93,33.53,morning,7.7,63,1.2,Risk-off,bullish
